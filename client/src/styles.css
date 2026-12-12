@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f6f7fb; color: #1d2433; }
+nav { display: flex; gap: 1rem; align-items: center; padding: 0.75rem 1.5rem; background: #1f3a68; color: #fff; }
+nav a { color: #dbe6ff; text-decoration: none; }
+nav button { margin-left: auto; }
+main { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+.card { background: #fff; border-radius: 10px; padding: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.narrow { max-width: 380px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.6rem; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+small { display: block; color: #6b7385; }
+input, textarea, select { width: 100%; padding: 0.55rem; border: 1px solid #cfd5e2; border-radius: 6px; font: inherit; }
+button, .button { padding: 0.5rem 1rem; border: 0; border-radius: 6px; background: #2f6fed; color: #fff; cursor: pointer; text-decoration: none; }
+button.link { background: none; color: #2f6fed; }
+.error { color: #c0392b; }
+.check { display: flex; gap: 0.4rem; align-items: center; }
+.check input { width: auto; }
+.bubble { padding: 0.5rem 0.8rem; border-radius: 12px; max-width: 75%; }
+.bubble.me { align-self: flex-end; background: #2f6fed; color: #fff; }
+.bubble.them { align-self: flex-start; background: #e6e9f2; }
